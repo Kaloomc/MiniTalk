@@ -6,7 +6,7 @@
 /*   By: fgarnier <fgarnier@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/22 17:15:57 by fgarnier          #+#    #+#             */
-/*   Updated: 2025/11/25 15:01:34 by fgarnier         ###   ########.fr       */
+/*   Updated: 2025/11/25 15:44:34 by fgarnier         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -55,7 +55,6 @@ int	main(int ac, char **av)
 	sigemptyset(&block);
 	sigaddset(&block, SIGUSR1);
 	sigprocmask(SIG_BLOCK, &block, NULL);
-	
 	while (av[2][i])
 		send_letter(av[2][i++], pid);
 	send_letter('\0', pid);
