@@ -6,21 +6,11 @@
 /*   By: fgarnier <fgarnier@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/16 20:51:10 by fgarnier          #+#    #+#             */
-/*   Updated: 2025/10/17 01:15:32 by fgarnier         ###   ########.fr       */
+/*   Updated: 2025/11/25 15:14:41 by fgarnier         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ft_printf.h"
-
-int	ft_strlen(char *s)
-{
-	int	i;
-
-	i = 0;
-	while (s && s[i])
-		i++;
-	return (i);
-}
 
 int	ft_putstr(char *s)
 {
