@@ -6,10 +6,11 @@
 /*   By: fgarnier <fgarnier@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/22 17:15:57 by fgarnier          #+#    #+#             */
-/*   Updated: 2025/11/25 15:44:34 by fgarnier         ###   ########.fr       */
+/*   Updated: 2025/11/26 09:16:13 by fgarnier         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
+#include "ft_printf/ft_printf.h"
 #include "libft/libft.h"
 #include <signal.h>
 #include <unistd.h>
@@ -47,6 +48,11 @@ int	main(int ac, char **av)
 	if (ac != 3)
 		return (0);
 	pid = ft_atoi(av[1]);
+	if (pid <= 0 || kill(pid, 0) == -1)
+	{
+		ft_printf("Error: Invalid PID\n");
+		return (1);
+	}
 	i = 0;
 	sa.sa_handler = ack_handler;
 	sigemptyset(&sa.sa_mask);
